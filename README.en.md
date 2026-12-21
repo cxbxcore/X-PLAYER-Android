@@ -12,7 +12,7 @@ I am a musician, not a programmer. I don't know how to program and I didn't have
 
 ## What is X-PLAYER Android?
 
-X-PLAYER Android is the reduced, lightweight version of [X-PLAYER for PC](https://github.com/cxbxcore/X-Player). It is a simpler, more streamlined player: it does not try to replace generic players or to be a full DJ program. It does the same job as X-PLAYER on PC — listen to your local music while seeing its waveform, BPM, key and visualizers — but adapted to a phone's screen and way of use.
+X-PLAYER Android is the reduced, lightweight version of [X-PLAYER for PC](https://github.com/cxbxcore/X-Player). It is a simpler, more streamlined player: it does not try to replace generic players or to be a full DJ program. It does practically the same job as X-PLAYER on PC — listen to your local music while seeing its waveform, BPM, key and visualizers — but adapted to a phone's screen and way of use.
 
 It is entirely local: your music is not uploaded anywhere. It has no playlist and uses no YouTube or Spotify APIs. On purpose, it is a small, direct tool for looking at and listening to your songs.
 
@@ -49,6 +49,16 @@ Download the APK of the latest version, **X-PLAYER Android v1.0.0**, from [Relea
 
 You can also build the app from this repository's source code with Android Studio, or clone it and make it your own (see “From an artist for artists”).
 
+ 
+
+## Usage and controls
+
+- **Changing the BPM and key:** if the BPM or the key is not detected correctly, quickly double-tap where the key is or where the BPM is and change it as you like.
+- **Waveform zoom:** the zoom is static: a tap on the waveform switches it from 1x to 2x, and another tap switches it back to 1x. You cannot drag the waveform or adjust the zoom much.
+- **Repeat:** use the repeat function to play the song on repeat.
+- **Library analysis:** it analyzes the library without saving cache, to save cache. Each song waits a few seconds while it is scanned, with the scan progress shown to the right of the next-song button; once scanning finishes, that's it. The same goes for every song.
+
+
 ## PC version
 
 The full version for Windows and macOS lives in its own repository: **https://github.com/cxbxcore/X-Player**
@@ -75,5 +85,7 @@ Made by **CXB & Dark Lord Releases**.
 - X: https://twitter.com/Iamcxb
 - YouTube: https://www.youtube.com/channel/UCDb-eTr3iWKXv0ukQEW-Azg
 - Discord: https://discord.gg/AdPUXS4cKF
+ 
+
 
 Support the project: http://paypal.me/saul.dxsgn
