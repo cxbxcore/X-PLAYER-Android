@@ -1,0 +1,19 @@
+# Gradle / Android build outputs
+.gradle/
+.kotlin/
+build/
+app/build/
+*.apk
+*.aab
+
+# IDE
+.idea/
+*.iml
+captures/
+
+# Local config (contains SDK path)
+local.properties
+
+# OS
+.DS_Store
+Thumbs.db
