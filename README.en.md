@@ -2,17 +2,17 @@
   <img src="assets/xplayer_logo.png" alt="X-PLAYER" width="340">
 </p>
 
-# X-PLAYER Android
+# X-PLAYER-Mobile
 
 [Versión en español](README.md)
 
-**A simple, lightweight local audio player for Android, with a Serato-style waveform, BPM, key and real-time visualizers.**
+**A simple, lightweight local audio player for mobile, with a Serato-style waveform, BPM, key and real-time visualizers.** The version available today is the Android one; the iPhone/iOS version will come later in this same repository, X-PLAYER-Mobile.
 
 I am a musician, not a programmer. I don't know how to program and I didn't have the resources to pay a developer, so I made this program with artificial intelligence, as best I could, from an idea I had had for a long time: I didn't want to open MiniMeters, Serato and OBS just to record the spectrum of a song. What mattered most to me was reconstructing the waveform in Serato style, and that is the heart of X-PLAYER. The rest — the Rekordbox style, the MiniMeters-style meters and the Mega Oscilloscope — is a plus. The meters are generic: they work, but they are not an exact copy of anything. It is open source because that is how it should be. Use it, improve it, make it yours.
 
-## What is X-PLAYER Android?
+## What is X-PLAYER-Mobile?
 
-X-PLAYER Android is the reduced, lightweight version of [X-PLAYER for PC](https://github.com/cxbxcore/X-Player). It is a simpler, more streamlined player: it does not try to replace generic players or to be a full DJ program. It does practically the same job as X-PLAYER on PC — listen to your local music while seeing its waveform, BPM, key and visualizers — but adapted to a phone's screen and way of use.
+X-PLAYER-Mobile is the repository for the mobile version of X-PLAYER: the version available today is the Android one, reduced and lightweight compared with [X-PLAYER for PC](https://github.com/cxbxcore/X-Player). It is a simpler, more streamlined player: it does not try to replace generic players or to be a full DJ program. It does practically the same job as X-PLAYER on PC — listen to your local music while seeing its waveform, BPM, key and visualizers — but adapted to a phone's screen and way of use.
 
 It is entirely local: your music is not uploaded anywhere. It has no playlist and uses no YouTube or Spotify APIs. On purpose, it is a small, direct tool for looking at and listening to your songs.
 
@@ -45,7 +45,7 @@ The Android version is reduced and lightweight on purpose. Compared with [X-PLAY
 
 ## Download and installation
 
-Download the APK of the latest version, **X-PLAYER Android v1.0.0**, from [Releases](https://github.com/cxbxcore/X-PLAYER-Android/releases): the file is **`X-PLAYER-Android.apk`** (21.5 MB, debug APK). Open it on your phone and follow the installation (Android may ask for permission to install apps from that source).
+Download the APK of the latest version, **the Android version, v1.0.0**, from [Releases](https://github.com/cxbxcore/X-PLAYER-Mobile/releases): the file is **`X-PLAYER-Android.apk`** (21.5 MB, debug APK). Open it on your phone and follow the installation (Android may ask for permission to install apps from that source).
 
 You can also build the app from this repository's source code with Android Studio, or clone it and make it your own (see “From an artist for artists”).
 
