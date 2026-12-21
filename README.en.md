@@ -6,7 +6,7 @@
 
 [Versión en español](README.md)
 
-**A simple, lightweight local audio player for mobile, with a Serato-style waveform, BPM, key and real-time visualizers.** The version available today is the Android one; the iPhone/iOS version will come later in this same repository, X-PLAYER-Mobile.
+**A simple, lightweight local audio player for mobile, with a Serato-style waveform, BPM, key and real-time visualizers.** The version available today is the Android one; the iPhone/iOS port is in development under the `ios/` folder of this same repository, X-PLAYER-Mobile.
 
 I am a musician, not a programmer. I don't know how to program and I didn't have the resources to pay a developer, so I made this program with artificial intelligence, as best I could, from an idea I had had for a long time: I didn't want to open MiniMeters, Serato and OBS just to record the spectrum of a song. What mattered most to me was reconstructing the waveform in Serato style, and that is the heart of X-PLAYER. The rest — the Rekordbox style, the MiniMeters-style meters and the Mega Oscilloscope — is a plus. The meters are generic: they work, but they are not an exact copy of anything. It is open source because that is how it should be. Use it, improve it, make it yours.
 

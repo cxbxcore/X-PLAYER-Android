@@ -6,7 +6,7 @@
 
 [English version](README.en.md)
 
-**Reproductor de audio local, simple y ligero para móvil, con waveform estilo Serato, BPM, key y visualizadores en tiempo real.** Hoy la versión disponible es la de Android; la versión para iPhone/iOS vendrá después en este mismo repositorio, X-PLAYER-Mobile.
+**Reproductor de audio local, simple y ligero para móvil, con waveform estilo Serato, BPM, key y visualizadores en tiempo real.** Hoy la versión disponible es la de Android; el port para iPhone/iOS está en desarrollo en la carpeta `ios/` de este mismo repositorio (X-PLAYER-Mobile).
 
 Soy músico, no programador. No sé programar y no tenía recursos para pagar a un desarrollador, así que hice este programa con inteligencia artificial, como pude, a partir de una idea que tenía desde hace mucho tiempo: no quería abrir MiniMeters, Serato y OBS solo para grabar el espectro de una canción. Lo que más me importaba era reconstruir la waveform al estilo Serato, y ese es el corazón de X-PLAYER. El resto —el estilo Rekordbox, los meters tipo MiniMeters y el Mega Osciloscopio— es un plus. Los meters son genéricos: funcionan, pero no son una copia exacta de nada. Es código abierto porque así debe ser. Úsalo, mejóralo, hazlo tuyo.
 
@@ -48,6 +48,8 @@ La versión de Android es reducida y ligera a propósito. Frente a [X-PLAYER par
 Descarga el APK de la última versión, **la versión de Android v1.0.0**, desde [Releases](https://github.com/cxbxcore/X-PLAYER-Mobile/releases): el archivo es **`X-PLAYER-Android.apk`** (21.5 MB, APK debug). Ábrelo en tu teléfono y sigue la instalación (Android puede pedir permiso para instalar aplicaciones desde esa fuente).
 
 También puedes compilar la app desde el código fuente de este repositorio con Android Studio, o clonarla y hacerla a tu gusto (ver «De un artista para artistas»).
+
+Para iOS: el port está en `ios/` (paquete Swift + CI en GitHub Actions). Aún no hay app instalable; requiere un Mac con Xcode para compilar y firmar.
 
 ## Uso y controles
 
