@@ -1,0 +1,79 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/cxbxcore/X-Player/main/xplayerlogox.png" alt="X-PLAYER" width="340">
+</p>
+
+# X-PLAYER Android
+
+[English version](README.en.md)
+
+**Reproductor de audio local, simple y ligero para Android, con waveform estilo Serato, BPM, key y visualizadores en tiempo real.**
+
+Soy músico, no programador. No sé programar y no tenía recursos para pagar a un desarrollador, así que hice este programa con inteligencia artificial, como pude, a partir de una idea que tenía desde hace mucho tiempo: no quería abrir MiniMeters, Serato y OBS solo para grabar el espectro de una canción. Lo que más me importaba era reconstruir la waveform al estilo Serato, y ese es el corazón de X-PLAYER. El resto —el estilo Rekordbox, los meters tipo MiniMeters y el Mega Osciloscopio— es un plus. Los meters son genéricos: funcionan, pero no son una copia exacta de nada. Es código abierto porque así debe ser. Úsalo, mejóralo, hazlo tuyo.
+
+## ¿Qué es X-PLAYER Android?
+
+X-PLAYER Android es la versión reducida y ligera de [X-PLAYER para PC](https://github.com/cxbxcore/X-Player). Es un reproductor más simple y simplificado: no pretende reemplazar a los reproductores genéricos ni ser un programa de DJ completo. Sirve para lo mismo que el X-PLAYER de PC —escuchar tu música local viendo su waveform, su BPM, su key y sus visualizadores—, pero adaptado a la pantalla y al uso de un teléfono.
+
+Es enteramente local: tu música no se sube a ninguna parte. No tiene playlist y no usa APIs de YouTube ni de Spotify. Es, a propósito, una herramienta pequeña y directa para mirar y escuchar tus canciones.
+
+> X-PLAYER es un proyecto independiente. No usa código de Serato, MiniMeters ni Rekordbox y no está afiliado a esas marcas; solo se inspira en su forma de mostrar la música.
+
+## Características
+
+- **Waveform estilo Serato** de color estático: no cambia de colores.
+- **Zoom estático del waveform**: un tap sobre el waveform cambia de 1x a 2x, y otro tap vuelve a 1x. Sin arrastrar.
+- **Visualizadores en tiempo real**: espectrograma, estereoscopio, espectro, osciloscopio y waveform.
+- **Ventanitas de meters no redimensionables**: en el teléfono tienen un tamaño fijo, pensado para que todo quepa y se lea bien sin andar ajustando paneles.
+- **Detección de BPM y key**, editables: con un doble tap rápido donde está el key o el BPM puedes corregirlos a mano.
+- **Función repeat** para repetir la canción.
+- **Análisis de biblioteca sin guardar caché**, para ahorrar espacio de caché en el teléfono. El progreso del escaneo se muestra a la derecha del botón de siguiente canción, y el análisis toma unos segundos de espera por canción.
+- **Sin grabador interno**: cada teléfono ya graba la pantalla, así que no hace falta duplicar esa función dentro de la app. Graba la pantalla con la herramienta de tu teléfono mientras suena la canción.
+- **Sin playlist** y **sin APIs de YouTube ni Spotify**: enteramente local.
+
+## Diferencias con la versión de PC
+
+La versión de Android es reducida y ligera a propósito. Frente a [X-PLAYER para PC](https://github.com/cxbxcore/X-Player):
+
+| | PC (Windows y macOS) | Android |
+| --- | --- | --- |
+| Grabador de video interno | Sí | No: usa la grabación de pantalla del teléfono |
+| Ventanitas de meters | Redimensionables y flotantes | Tamaño fijo, no redimensionables |
+| Waveform | Varios estilos y colores | Color estático estilo Serato, sin cambiar de colores |
+| Zoom del waveform | Ajustable | Estático: tap para alternar 1x / 2x, sin arrastrar |
+| Playlist | Biblioteca con carpetas | Sin playlist |
+| Análisis de biblioteca | Con caché local | Sin guardar caché, para ahorrar espacio |
+
+## Descarga e instalación
+
+Todavía **no hay un APK publicado en [Releases](https://github.com/cxbxcore/X-PLAYER-Android/releases)**. Cuando se publique la primera versión, el APK se podrá descargar desde esa sección: se descarga el archivo `.apk`, se abre en el teléfono y se sigue la instalación (Android puede pedir permiso para instalar aplicaciones desde esa fuente).
+
+Mientras tanto, puedes compilar la app desde el código fuente de este repositorio con Android Studio, o clonarla y hacerla a tu gusto (ver «De un artista para artistas»).
+
+## Versión para PC
+
+La versión completa para Windows y macOS está en su propio repositorio: **https://github.com/cxbxcore/X-Player**
+
+## De un artista para artistas
+
+X-PLAYER fue hecho por un artista, para artistas. No es el producto de una gran empresa: es una idea personal, hecha con cariño y con ayuda de la IA, para resolver algo que yo mismo necesitaba al hacer mi música y mi contenido.
+
+Si te sirve, úsalo. Y si quieres ir más lejos, **clónalo y hazlo a tu gusto**: cambia lo que quieras, agrégale lo que te falte, dale tu propio estilo. Solo te pido una cosa: **compártemelo**. Quiero ver cuánto cariño y desarrollo le das a mi idea, qué se te ocurre y hasta dónde la llevas. Ver crecer esta idea en manos de otros artistas es la mejor parte de haberla compartido.
+
+## Licencia
+
+Este proyecto está bajo la licencia MIT. Consulta el archivo [LICENSE](LICENSE) para más detalles.
+
+## Autor
+
+Hecho por **CXB & Dark Lord Releases**.
+
+- Instagram: https://instagram.com/cxb.core
+- SoundCloud: https://soundcloud.com/cxbxcore
+- Spotify: https://open.spotify.com/artist/5gcwcJitEUrfcz32kiSyIp
+- Linktree: https://linktr.ee/cxbxcore
+- TikTok: https://tiktok.com/@cxbxcore
+- X: https://twitter.com/Iamcxb
+- YouTube: https://www.youtube.com/channel/UCDb-eTr3iWKXv0ukQEW-Azg
+- Discord: https://discord.gg/AdPUXS4cKF
+
+Apoya el proyecto: http://paypal.me/saul.dxsgn
