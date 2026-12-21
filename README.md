@@ -12,7 +12,7 @@ Soy músico, no programador. No sé programar y no tenía recursos para pagar a 
 
 ## ¿Qué es X-PLAYER Android?
 
-X-PLAYER Android es la versión reducida y ligera de [X-PLAYER para PC](https://github.com/cxbxcore/X-Player). Es un reproductor más simple y simplificado: no pretende reemplazar a los reproductores genéricos ni ser un programa de DJ completo. Sirve para lo mismo que el X-PLAYER de PC —escuchar tu música local viendo su waveform, su BPM, su key y sus visualizadores—, pero adaptado a la pantalla y al uso de un teléfono.
+X-PLAYER Android es la versión reducida y ligera de [X-PLAYER para PC](https://github.com/cxbxcore/X-Player). Es un reproductor más simple y simplificado: no pretende reemplazar a los reproductores genéricos ni ser un programa de DJ completo. Sirve prácticamente para lo mismo que el X-PLAYER de PC —escuchar tu música local viendo su waveform, su BPM, su key y sus visualizadores—, pero adaptado a la pantalla y al uso de un teléfono.
 
 Es enteramente local: tu música no se sube a ninguna parte. No tiene playlist y no usa APIs de YouTube ni de Spotify. Es, a propósito, una herramienta pequeña y directa para mirar y escuchar tus canciones.
 
@@ -48,6 +48,14 @@ La versión de Android es reducida y ligera a propósito. Frente a [X-PLAYER par
 Descarga el APK de la última versión, **X-PLAYER Android v1.0.0**, desde [Releases](https://github.com/cxbxcore/X-PLAYER-Android/releases): el archivo es **`X-PLAYER-Android.apk`** (21.5 MB, APK debug). Ábrelo en tu teléfono y sigue la instalación (Android puede pedir permiso para instalar aplicaciones desde esa fuente).
 
 También puedes compilar la app desde el código fuente de este repositorio con Android Studio, o clonarla y hacerla a tu gusto (ver «De un artista para artistas»).
+
+## Uso y controles
+
+- **Modificar el BPM y el key:** si el BPM o el key no están bien detectados, haz doble tap rápido donde está el key o donde está el BPM y modifícalo a gusto.
+- **Zoom del waveform:** el zoom es estático: con un tap en el waveform cambia de 1x a 2x y con otro tap vuelve de regreso a 1x. No se puede arrastrar el waveform ni modificar mucho el zoom.
+- **Repeat:** usa la función repeat para reproducir la canción en repeat.
+- **Análisis de la biblioteca:** analiza la biblioteca sin guardar caché, para ahorrar caché. Cada canción espera unos segundos mientras se escanea, con el progreso de escaneo a la derecha del botón de siguiente canción; termina de escanear y ya está. Igual con todas las canciones.
+
 
 ## Versión para PC
 
