@@ -45,9 +45,9 @@ The Android version is reduced and lightweight on purpose. Compared with [X-PLAY
 
 ## Download and installation
 
-There is **no APK published in [Releases](https://github.com/cxbxcore/X-PLAYER-Android/releases) yet**. When the first version is published, the APK will be downloadable from that section: download the `.apk` file, open it on your phone and follow the installation (Android may ask for permission to install apps from that source).
+Download the APK of the latest version, **X-PLAYER Android v1.0.0**, from [Releases](https://github.com/cxbxcore/X-PLAYER-Android/releases): the file is **`X-PLAYER-Android.apk`** (21.5 MB, debug APK). Open it on your phone and follow the installation (Android may ask for permission to install apps from that source).
 
-In the meantime, you can build the app from this repository's source code with Android Studio, or clone it and make it your own (see “From an artist for artists”).
+You can also build the app from this repository's source code with Android Studio, or clone it and make it your own (see “From an artist for artists”).
 
 ## PC version
 
