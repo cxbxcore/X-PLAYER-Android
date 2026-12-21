@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/cxbxcore/X-Player/main/xplayerlogox.png" alt="X-PLAYER" width="340">
+  <img src="assets/xplayer_logo.png" alt="X-PLAYER" width="340">
 </p>
 
 # X-PLAYER Android
